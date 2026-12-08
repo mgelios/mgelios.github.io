@@ -106,9 +106,9 @@
                     "Eliminated thread-pool saturation bottlenecks under high concurrency, increasing sustainable throughput capacity by 8x and cutting heavy-request latency from 3–4 minutes down to ~30 seconds through load profiling and execution pool tuning.",
                     "Optimized latency by 3x across 20% of internal tools by conducting load testing, identifying saturation points, reordering queries, and fine-tuning execution parameters.",
                     "Unified GraphQL request processing around Netflix DGS, reducing codebase volume by 10% and boosting bug resolution speed by 15%.",
+                    "Introduced a new MCP configuration end-to-end and updated ~10 configs within a 139-config fleet, enabling AI agents to interact with service capabilities safely and consistently.",
                     "Drove end-to-end delivery of 3 core tooling services from stakeholder requirements alignment to production launch",
-                    "Refactored error handling into a unified global taxonomy, eliminating 95% of unhandled failures and boosting system observability.",
-                    "Championed code quality and engineering standards through daily PR reviews, ensuring high codebase maintainability and accelerating onboarding for new team members."
+                    "Refactored error handling into a unified global taxonomy, eliminating 95% of unhandled failures and boosting system observability."
                 ]
             },
             "projects": [
@@ -135,16 +135,9 @@
             "period": "Sep 2024 - Apr 2026",
             "position": "Senior Software Engineer",
             "bullets": {
-                "java": [
-                    "Refactored ServiceNOW API integration from a standalone service to a lightweight library, reducing architectural complexity and improving component reliability.",
-                    "Led a refactor to simplify control flow and isolate responsibilities, enabling effective test coverage."
-                ],
-                "python": [
-                    "Designed and implemented new approach (from service to library) to reduce complexity, latency and increase reliability of interaction with ServiceNOW API.",
-                    "Took key role in design and development of new solution for automation of ServiceNOW items processing — cloud-native, Azure services, async processing using Python AsyncIO.",
-                    "Led a refactor to simplify control flow and isolate responsibilities, enabling effective test coverage and improving maintainability of the codebase."
-                ],
                 "common": [
+                    "Took key role in design and development of new solution for automation of ServiceNOW items processing — cloud-native, Azure services, async processing using Python AsyncIO. Led migration from on-premise solution to cloud-native solution, improving scalability and maintainability. ",
+                    "Led a refactor to simplify control flow and isolate responsibilities, enabling effective test coverage and improving maintainability of the codebase.",
                     "Automated ~50% of incoming ticket workflows for a team of 200–300 engineers and refactored ServiceNow integration into a modular library to improve reliability and testability.",
                     "Integrated a multi-tool AI workflow (GitHub Copilot, Claude, ChatGPT, Gemini) into day-to-day engineering practice over 12+ months, reducing boilerplate authoring time and compressing research-to-solution cycles."
                 ]
