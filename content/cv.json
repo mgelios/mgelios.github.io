@@ -98,7 +98,7 @@
     ],
     "experience": [
         {
-            "employer": "Tooploox (Solvd company)",
+            "employer": "Tooploox (Solvd company), clients: eBay",
             "period": "May 2026 - now",
             "position": "Senior Java Developer",
             "bullets": {
@@ -175,7 +175,7 @@
             ]
         },
         {
-            "employer": "Akvelon",
+            "employer": "Akvelon, clients: Intapp",
             "period": "Jul 2022 - Aug 2024",
             "position": "Senior Software Engineer",
             "bullets": {
@@ -218,7 +218,7 @@
             ]
         },
         {
-            "employer": "Seavus",
+            "employer": "Seavus, clients: Heart for Health (H4H), TangoVote, Compumark",
             "period": "Jul 2018 - Jun 2021",
             "position": "Software Engineer",
             "bullets": {
@@ -288,7 +288,7 @@
             ]
         },
         {
-            "employer": "Forte Group",
+            "employer": "Forte Group, clients: Columbia Pipe, Pureformulas, Gildan, Healthy Directions",
             "period": "Jan 2016 - Jul 2018",
             "position": "Java/ATG Developer",
             "bullets": {
