@@ -103,6 +103,7 @@
             "position": "Senior Java Developer",
             "bullets": {
                 "common": [
+                    "Eliminated thread-pool saturation bottlenecks under high concurrency, increasing sustainable throughput capacity by 8x and cutting heavy-request latency from 3–4 minutes down to ~30 seconds through load profiling and execution pool tuning.",
                     "Optimized latency by 3x across 20% of internal tools by conducting load testing, identifying saturation points, reordering queries, and fine-tuning execution parameters.",
                     "Unified GraphQL request processing around Netflix DGS, reducing codebase volume by 10% and boosting bug resolution speed by 15%.",
                     "Drove end-to-end delivery of 3 core tooling services from stakeholder requirements alignment to production launch",
@@ -134,7 +135,7 @@
             "period": "Sep 2024 - Apr 2026",
             "position": "Senior Software Engineer",
             "bullets": {
-                  "java": [
+                "java": [
                     "Refactored ServiceNOW API integration from a standalone service to a lightweight library, reducing architectural complexity and improving component reliability.",
                     "Led a refactor to simplify control flow and isolate responsibilities, enabling effective test coverage."
                 ],
@@ -144,6 +145,7 @@
                     "Led a refactor to simplify control flow and isolate responsibilities, enabling effective test coverage and improving maintainability of the codebase."
                 ],
                 "common": [
+                    "Automated ~50% of incoming ticket workflows for a team of 200–300 engineers and refactored ServiceNow integration into a modular library to improve reliability and testability.",
                     "Integrated a multi-tool AI workflow (GitHub Copilot, Claude, ChatGPT, Gemini) into day-to-day engineering practice over 12+ months, reducing boilerplate authoring time and compressing research-to-solution cycles."
                 ]
             },
@@ -180,8 +182,7 @@
             "position": "Senior Software Engineer",
             "bullets": {
                 "common": [
-                    "Built PySpark data pipelines on Databricks using Medallion architecture (raw → curated → consumption zones) for Intapp",
-                    "Enhanced pipeline execution observability by implementing a structured logging system, increasing diagnostic data collection by 50%."
+                    "Built PySpark pipelines on Databricks using Medallion architecture—including a ~40 GB cold migration over a multi-hour window—and boosted diagnostic data collection by 50% via structured logging."
                 ]
             },
             "projects": [
