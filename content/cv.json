@@ -175,7 +175,8 @@
             "position": "Senior Software Engineer",
             "bullets": {
                 "common": [
-                    "Built PySpark pipelines on Databricks using Medallion architecture—including a ~40 GB cold migration over a multi-hour window—and boosted diagnostic data collection by 50% via structured logging."
+                    "Built PySpark pipelines on Databricks using Medallion architecture—including a ~40 GB cold migration over a multi-hour window—and boosted diagnostic data collection by 50% via structured logging.",
+                    "Participated in event-driven data workflows involving Kafka producers/consumers to decouple ingestion and downstream processing with limited hands-on scope."
                 ]
             },
             "projects": [
